@@ -12,7 +12,7 @@
    ========================================================================== */
 
 html {
-  color: #00FF44;
+  color: white;
   font-size: 2em;
   font-family: "Times New Roman";
   line-height: 1.4;
@@ -143,10 +143,20 @@ table {
 
 /*~~~~~~~~~~~~~~~~~~~~~~~~*/
 
-@font-face {
-	font-family: "handwriting draft";
-	src: url("../fonts/handwriting_draft/handwriting-draft_free-version.ttf") format('truetype');
+.silkscreen-regular {
+  font-family: "Silkscreen", sans-serif;
+  font-weight: 400;
+  font-style: normal;
 }
+
+.silkscreen-bold {
+  font-family: "Silkscreen", sans-serif;
+  font-style: normal;
+}
+/* @font-face { */
+/* 	font-family: "handwriting draft"; */
+/* 	src: url("../fonts/handwriting_draft/handwriting-draft_free-version.ttf") format('truetype'); */
+/* } */
 
 :root {
   --board-width: 40vw;
@@ -164,11 +174,16 @@ main {
 }
 
 h1 {
-	font-family: "handwriting draft", Sans-Serif;
-	font-style: italic;
-	color: white;
+	/* font-family: "handwriting draft", Sans-Serif; */
+	font-family: "Silkscreen", sans-serif;
+	font-weight: 700;
+	color: #00FF44;
 	background-color: rgb(20, 20, 20);
 	margin: 0;
+}
+
+p.small {
+	font-size: 50%
 }
 
 a:link {
@@ -232,7 +247,7 @@ figure figcaption {
 	position: sticky;
 	top: -1px;
 	left: 0px;
-	background-color: rgb(80, 0, 0);
+	background-color: rgb(0, 0, 0);
 	z-index: 2;
   box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
 }
